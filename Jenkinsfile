@@ -19,5 +19,13 @@ pipeline {
                 echo 'Deploying application'
             }
         }
+
+        stage('Package') {
+    steps {
+        echo 'Packaging application'
     }
 }
+
+    }
+}
+
